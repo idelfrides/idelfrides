@@ -115,9 +115,9 @@ See More at [My website](https://linktr.ee/ijwm_oficial) 🚀   &nbsp;&nbsp;&nbs
 
 ### 🧠 Engineering Stack
 
-[![My Skills](https://skillicons.dev/icons?i=python,dotnet,cs,go)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,dotnet,cs)](https://skillicons.dev)
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,graphql)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,html,css)](https://skillicons.dev)
 
 ### 🗄️ Database Engineering
 
@@ -125,7 +125,7 @@ See More at [My website](https://linktr.ee/ijwm_oficial) 🚀   &nbsp;&nbsp;&nbs
 
 ### ☁️ Cloud Ecosystem
 
-[![My Skills](https://skillicons.dev/icons?i=azure,aws,gcp)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=azure,aws)](https://skillicons.dev)
 
 ### ⚙️ Development Ecosystem
 
@@ -150,12 +150,14 @@ See More at [My website](https://linktr.ee/ijwm_oficial) 🚀   &nbsp;&nbsp;&nbs
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-%23F9A825.svg?style=for-the-badge&logo=googlecolab&logoColor=white)
 ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
+<!-- ![GraphQL](https://img.shields.io/badge/graphql) -->
 
 ![NetBeans IDE](https://img.shields.io/badge/NetBeansIDE-1B6AC6.svg?style=for-the-badge&logo=apache-netbeans-ide&logoColor=white)
 ![Insomnia](https://img.shields.io/badge/Insomnia-black?style=for-the-badge&logo=insomnia&logoColor=5849BE)
 ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 ![Duolingo](https://img.shields.io/badge/Duolingo-%234DC730.svg?style=for-the-badge&logo=Duolingo&logoColor=white)
+
 
 
 <!---
