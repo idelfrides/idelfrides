@@ -1,5 +1,8 @@
   # Hi, There! <br> I'm Glad to Have You Here! 👋
 
+
+<div align="center">
+  
 Computer & Software Engineer focused on distributed systems, backend engineering, and applied AI — advancing technology in Brazil and worldwide through scalable software ecosystems 🎯.
 
 
@@ -43,7 +46,7 @@ Let's talk about .NET/C#, Python, Django, SQL, Data Science universe and Artific
 ![<img src="https://raw.githubusercontent.com/idelfrides/portfolio-assets/main/badges/Certificates_and_Badges.jpeg" alt="Certificates & Badges Collection" width="130"/>](https://encurtador.com.br/FPKk) -->
 
 
-See More at [My website](https://linktr.ee/ijwm_oficial) 🚀   &nbsp;&nbsp;&nbsp; |  &nbsp;&nbsp;&nbsp;  Visit My Github Organization : [IJDEVPRO Engineering](https://github.com/IJDEVPRO-Org)  🚀  
+<!-- See More at [My website](https://linktr.ee/ijwm_oficial) 🚀   &nbsp;&nbsp;&nbsp; |  &nbsp;&nbsp;&nbsp;  Visit My Github Organization : [IJDEVPRO Engineering](https://github.com/IJDEVPRO-Org)  🚀  -->
 
 <br>
 
@@ -51,6 +54,9 @@ See More at [My website](https://linktr.ee/ijwm_oficial) 🚀   &nbsp;&nbsp;&nbs
 ![Current Job](https://img.shields.io/badge/Current_Job-Banco_BTG_Pactual-darkblue)
 ![Goal](https://img.shields.io/badge/Goal-Professional_Continuous_Evolution-purple)
 ![Working](https://img.shields.io/badge/Working_ON-Myself_to_became_better-orange)
+
+</div>
+
 
 ---
 
