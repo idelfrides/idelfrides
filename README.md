@@ -1,8 +1,7 @@
   # Hi, There! <br> I'm Glad to Have You Here! 👋
 
-Computer Engineer and Software Engineer focused on scalable systems, backend engineering and Artificial Intelligence advanced user 💪🏽 🔥 . 
+Computer & Software Engineer focused on distributed systems, backend engineering, and applied AI — advancing technology in Brazil and worldwide through scalable software ecosystems 🎯.
 
-My mission is Contributing to the evolution of technology in Brazil and worldwide through scalable engineering ecosystems and modern software development.🎯
 
 <!-- 
 My name is **Idelfrides Jorge** .
@@ -54,16 +53,18 @@ See More at [My website](https://linktr.ee/ijwm_oficial) 🚀   &nbsp;&nbsp;&nbs
 ![Working](https://img.shields.io/badge/Working_ON-Myself_to_became_better-orange)
 
 ---
-<!--
-# SKILL ICONS TEST
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,aws,linkedin)](https://skillicons.dev)
-<br><br>
+## 🚀 Featured Project
 
-[![My Skills](https://skillicons.dev/icons?i=devto)](https://linktr.ee/ijwm_oficial)
-[![My Skills](https://skillicons.dev/icons?i=webflow)](https://idelfridesjorgeengineer.com/)
-[![My Skills](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/engidelfridesjorge/)
--->
+> ### ⚡ Spec Kit Guide — Spec-Driven Development with AI (`v1.0.0`)
+> Interactive technical guide *(in Portuguese `pt-BR`)* covering **Spec-Driven Development (SDD)** end-to-end by integrating **GitHub Spec Kit**, **Claude Code CLI**, and **OpenRouter (`:free` models)** — featuring an interactive 9-step command pipeline, environment setup, structured prompt lab, and technology matrix.
+>
+> [![Live Portal](https://img.shields.io/badge/LIVE_PORTAL-050811?style=for-the-badge&logo=githubpages&logoColor=00F0FF)](https://idelfrides.github.io/speckit-with-claudecode-openrouter/)
+> [![Source Code](https://img.shields.io/badge/SOURCE_CODE_%26_SPECS-0F172A?style=for-the-badge&logo=github&logoColor=00F0FF)](https://github.com/idelfrides/speckit-with-claudecode-openrouter)
+> [![Release v1.0.0](https://img.shields.io/badge/RELEASE-v1.0.0-10B981?style=for-the-badge&labelColor=050811)](https://github.com/idelfrides/speckit-with-claudecode-openrouter/releases/tag/v1.0.0)
+
+---
+
 
 ### 🌐 Professional Network
 
