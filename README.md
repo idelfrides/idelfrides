@@ -62,7 +62,7 @@ Let's talk about .NET/C#, Python, Django, SQL, Data Science universe and Artific
 
 ## 🚀 Featured Project
 
-> ### ⚡ Spec Kit Guide — Spec-Driven Development with AI (`v1.2.0`)
+> ### ⚡ Spec Kit Guide — Spec-Driven Development with AI (`v1.2.0`) >>> [Access Here](https://idelfrides.github.io/speckit-with-claudecode-openrouter/)
 > Interactive technical guide *(in Portuguese `pt-BR`)* covering **Spec-Driven Development (SDD)** end-to-end by integrating **GitHub Spec Kit**, **Claude Code CLI**, and **OpenRouter (`:free` models)** — featuring an interactive 9-step command pipeline, environment setup, structured prompt lab, and technology matrix.
 >
 > [![Live Portal](https://img.shields.io/badge/LIVE_PORTAL-00F0FF?style=for-the-badge&logo=githubpages&logoColor=00F0FF)](https://idelfrides.github.io/speckit-with-claudecode-openrouter/)
