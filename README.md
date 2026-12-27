@@ -115,10 +115,29 @@ Let's talk about .NET/C#, Python, Django, SQL, Data Science universe and Artific
 
 ### 📊 Engineering Activity
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=idelfrides&theme=github_dark) 
+<!-- ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=idelfrides&theme=github_dark)  -->
 
 <!-- ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=idelfrides&theme=github_dark) -->
 
+<!-- CONJUNTI 01 -->
+
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=idelfrides&theme=aura&animation=draw&name=Eng.+Idelfrides++Jorge)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=idelfrides&theme=aura&animation=draw)
+![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=idelfrides&theme=aura&animation=draw)
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=idelfrides&theme=aura&animation=draw)
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=idelfrides&theme=aura&animation=draw&utcOffset=1)
+
+
+
+<!-- CONJUNTO 02 -->
+<!-- ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=idelfrides&theme=algolia&animation=draw&name=Eng.+Idelfrides++Jorge)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=idelfrides&theme=algolia&animation=draw)
+![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=idelfrides&theme=algolia&animation=draw)
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=idelfrides&theme=algolia&animation=draw)
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=idelfrides&theme=algolia&animation=draw&utcOffset=2) -->
+
+
+<!-- https://github-profile-summary-cards.vercel.app/demo.html -->
 
 ### 🧠 Engineering Stack
 
