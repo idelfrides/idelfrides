@@ -67,7 +67,7 @@ Let's talk about .NET/C#, Python, Django, SQL, Data Science universe and Artific
 >
 > [![Live Portal](https://img.shields.io/badge/LIVE_PORTAL-00F0FF?style=for-the-badge&logo=githubpages&logoColor=00F0FF)](https://idelfrides.github.io/speckit-with-claudecode-openrouter/)
 > [![Source Code](https://img.shields.io/badge/SOURCE_CODE_%26_SPECS-0F172A?style=for-the-badge&logo=github&logoColor=00F0FF)](https://github.com/idelfrides/speckit-with-claudecode-openrouter)
-> [![Release v1.2.0](https://img.shields.io/badge/RELEASE-v1.2.0-10B981?style=for-the-badge&labelColor=050811)](https://github.com/idelfrides/speckit-with-claudecode-openrouter/releases/tag/v1.2.0)
+> [![Release v1.3.0](https://img.shields.io/badge/RELEASE-v1.2.0-10B981?style=for-the-badge&labelColor=050811)](https://github.com/idelfrides/speckit-with-claudecode-openrouter/releases/tag/v1.3.0)
 
 ---
 
